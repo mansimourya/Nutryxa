@@ -1,0 +1,42 @@
+{
+  "beverages_soft_drinks": {
+    "importantNutrients": ["sugars", "energy_kcal", "caffeine"],
+    "notes": "Prioritize added sugars and energy density; flag caffeine for children."
+  },
+  "dairy_yogurt": {
+    "importantNutrients": ["protein", "calcium", "saturated_fat", "added_sugars"],
+    "notes": "Compare protein and calcium vs added sugar in flavored yogurts."
+  },
+  "bakery_bread": {
+    "importantNutrients": ["fiber", "sodium", "whole_grain", "saturated_fat"],
+    "notes": "Whole grain and fiber matter; watch salt in breads and pastries."
+  },
+  "snacks_chips": {
+    "importantNutrients": ["sodium", "saturated_fat", "energy_kcal", "fiber"],
+    "notes": "Energy-dense; sodium and fat drive health impact."
+  },
+  "breakfast_cereal": {
+    "importantNutrients": ["fiber", "added_sugars", "sodium"],
+    "notes": "Many cereals are high in added sugar despite health claims."
+  },
+  "confectionery": {
+    "importantNutrients": ["sugars", "saturated_fat", "energy_kcal"],
+    "notes": "Treat as occasional; portion control is key."
+  },
+  "instant_noodles": {
+    "importantNutrients": ["sodium", "saturated_fat", "energy_kcal"],
+    "notes": "Seasoning sachets often add very high salt."
+  },
+  "ready_meals": {
+    "importantNutrients": ["sodium", "saturated_fat", "fiber", "protein"],
+    "notes": "Check preservative load and macro balance."
+  },
+  "sauces_condiments": {
+    "importantNutrients": ["sodium", "sugars", "energy_kcal"],
+    "notes": "Small servings can still add large sodium/sugar."
+  },
+  "baby_food": {
+    "importantNutrients": ["sodium", "added_sugars", "iron", "vitamin_d"],
+    "notes": "Stricter scrutiny; avoid excess salt and free sugars."
+  }
+}

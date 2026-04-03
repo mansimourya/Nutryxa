@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "units": {
+    "per100g": "Nutrition values compared per 100 g of product unless label states otherwise."
+  },
+  "sugar": {
+    "field": "sugars_g_per_100g",
+    "label": "Total sugars",
+    "thresholds": {
+      "low": { "max": 5, "note": "5 g or less per 100 g is often considered low sugar for solid foods (regional labels vary)." },
+      "medium": { "min": 5.1, "max": 15, "note": "Moderate sugar; check portion size." },
+      "high": { "min": 15.1, "note": "High sugar; frequent consumption may contribute to excess calorie intake." }
+    }
+  },
+  "salt": {
+    "field": "salt_g_per_100g",
+    "label": "Salt (sodium chloride)",
+    "thresholds": {
+      "low": { "max": 0.3, "note": "≤0.3 g salt per 100 g is a common 'low salt' style cutoff for solids (approximate)." },
+      "medium": { "min": 0.31, "max": 1.5, "note": "Moderate salt." },
+      "high": { "min": 1.51, "note": "High salt; watch total daily sodium from all meals." }
+    },
+    "sodium_mg_alternative": {
+      "field": "sodium_mg_per_100g",
+      "salt_from_sodium_formula": "salt_g ≈ sodium_mg × 2.5 / 1000"
+    }
+  },
+  "saturated_fat": {
+    "field": "saturated_fat_g_per_100g",
+    "label": "Saturated fat",
+    "thresholds": {
+      "low": { "max": 1.5, "note": "≤1.5 g sat fat per 100 g is often used as a low benchmark for solids (varies by region)." },
+      "medium": { "min": 1.51, "max": 5, "note": "Moderate saturated fat." },
+      "high": { "min": 5.1, "note": "High saturated fat; consider overall dietary pattern." }
+    }
+  },
+  "score_penalties": {
+    "description": "Optional mapping for automated nutrient scoring (example weights).",
+    "high_sugar": -5,
+    "high_salt": -5,
+    "high_saturated_fat": -5
+  }
+}

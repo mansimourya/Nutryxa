@@ -1,0 +1,177 @@
+[
+  {
+    "code": "E100",
+    "name": "Curcumin",
+    "aliases": ["Turmeric extract", "INS 100"],
+    "risk": "Safe",
+    "description": "Yellow color from turmeric; generally safe at permitted levels."
+  },
+  {
+    "code": "E150d",
+    "name": "Caramel color (sulfite ammonia process)",
+    "aliases": ["INS 150d", "Class IV caramel"],
+    "risk": "Moderate",
+    "description": "Brown color; some processes may form 4-MEI trace contaminants."
+  },
+  {
+    "code": "E202",
+    "name": "Potassium sorbate",
+    "aliases": ["INS 202"],
+    "risk": "Moderate",
+    "description": "Mold inhibitor; rare skin or GI sensitivity."
+  },
+  {
+    "code": "E211",
+    "name": "Sodium benzoate",
+    "aliases": ["INS 211"],
+    "risk": "High",
+    "description": "Preservative; benzene formation risk in acidic drinks with ascorbic acid."
+  },
+  {
+    "code": "E250",
+    "name": "Sodium nitrite",
+    "aliases": ["INS 250"],
+    "risk": "High",
+    "description": "Curing agent; can form nitrosamines when overcooked."
+  },
+  {
+    "code": "E300",
+    "name": "Ascorbic acid",
+    "aliases": ["Vitamin C", "INS 300"],
+    "risk": "Safe",
+    "description": "Antioxidant and acidulant; essential nutrient."
+  },
+  {
+    "code": "E322",
+    "name": "Lecithins",
+    "aliases": ["Soy lecithin", "Sunflower lecithin", "INS 322"],
+    "risk": "Safe",
+    "description": "Natural emulsifier; source of phospholipids."
+  },
+  {
+    "code": "E330",
+    "name": "Citric acid",
+    "aliases": ["INS 330"],
+    "risk": "Safe",
+    "description": "Acidulant and preservative; widespread in foods and drinks."
+  },
+  {
+    "code": "E407",
+    "name": "Carrageenan",
+    "aliases": ["INS 407"],
+    "risk": "Moderate",
+    "description": "Seaweed thickener; some report GI irritation."
+  },
+  {
+    "code": "E410",
+    "name": "Locust bean gum",
+    "aliases": ["Carob gum", "INS 410"],
+    "risk": "Safe",
+    "description": "Plant seed gum; soluble fiber."
+  },
+  {
+    "code": "E412",
+    "name": "Guar gum",
+    "aliases": ["INS 412"],
+    "risk": "Safe",
+    "description": "Thickener from guar seeds; may cause gas at high intake."
+  },
+  {
+    "code": "E415",
+    "name": "Xanthan gum",
+    "aliases": ["INS 415"],
+    "risk": "Safe",
+    "description": "Fermentation-derived thickener; very common in gluten-free products."
+  },
+  {
+    "code": "E433",
+    "name": "Polysorbate 80",
+    "aliases": ["Tween 80", "INS 433"],
+    "risk": "Moderate",
+    "description": "Emulsifier; rare hypersensitivity or GI upset."
+  },
+  {
+    "code": "E440",
+    "name": "Pectins",
+    "aliases": ["INS 440"],
+    "risk": "Safe",
+    "description": "Fruit fiber gelling agent."
+  },
+  {
+    "code": "E460",
+    "name": "Cellulose",
+    "aliases": ["INS 460", "Microcrystalline cellulose"],
+    "risk": "Moderate",
+    "description": "Insoluble fiber / anti-caking; low nutrition, may affect digestion in some."
+  },
+  {
+    "code": "E460(i)",
+    "name": "Microcrystalline cellulose",
+    "aliases": ["INS 460(i)", "MCC"],
+    "risk": "Moderate",
+    "description": "Powdered cellulose for texture; generally inert but bulking."
+  },
+  {
+    "code": "E466",
+    "name": "Carboxymethyl cellulose",
+    "aliases": ["CMC", "Cellulose gum", "INS 466"],
+    "risk": "Moderate",
+    "description": "Modified cellulose thickener; possible GI effects in sensitive people."
+  },
+  {
+    "code": "E471",
+    "name": "Mono- and diglycerides of fatty acids",
+    "aliases": ["INS 471"],
+    "risk": "Moderate",
+    "description": "Emulsifiers; may be sourced from palm or hydrogenated fats."
+  },
+  {
+    "code": "E500",
+    "name": "Sodium carbonates",
+    "aliases": ["Baking soda related", "INS 500"],
+    "risk": "Safe",
+    "description": "Raising agent / pH control; sodium contribution matters for some diets."
+  },
+  {
+    "code": "E621",
+    "name": "Monosodium glutamate",
+    "aliases": ["MSG", "INS 621"],
+    "risk": "High",
+    "description": "Umami enhancer; sensitivity reported by a minority."
+  },
+  {
+    "code": "E950",
+    "name": "Acesulfame K",
+    "aliases": ["Acesulfame potassium", "INS 950"],
+    "risk": "Moderate",
+    "description": "Non-caloric sweetener; acceptable daily intake regulated by authorities."
+  },
+  {
+    "code": "E951",
+    "name": "Aspartame",
+    "aliases": ["INS 951"],
+    "risk": "High",
+    "description": "Low-calorie sweetener; contraindicated in PKU."
+  },
+  {
+    "code": "E955",
+    "name": "Sucralose",
+    "aliases": ["INS 955"],
+    "risk": "Moderate",
+    "description": "Non-caloric sweetener; generally safe within ADI; gut effects debated."
+  },
+  {
+    "code": "E960",
+    "name": "Steviol glycosides",
+    "aliases": ["Stevia", "INS 960"],
+    "risk": "Safe",
+    "description": "Plant-derived high-intensity sweetener."
+  },
+  {
+    "code": "INS 300",
+    "name": "Ascorbic acid",
+    "aliases": ["E300"],
+    "risk": "Safe",
+    "description": "Same functional as E300; vitamin C."
+  }
+]

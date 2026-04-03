@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Water",
+    "aliases": ["Aqua"],
+    "risk": "Safe",
+    "description": "No caloric or chemical risk as an ingredient; quality depends on source and processing."
+  },
+  {
+    "name": "Sugar",
+    "aliases": ["Sucrose", "White Sugar", "Added Sugar"],
+    "risk": "High",
+    "description": "High sugar intake is linked to obesity, dental caries, and metabolic disease when consumed in excess."
+  },
+  {
+    "name": "Salt",
+    "aliases": ["Sodium Chloride", "Table Salt", "Sea Salt"],
+    "risk": "Moderate",
+    "description": "Excess sodium raises blood pressure and cardiovascular risk for sensitive individuals."
+  },
+  {
+    "name": "Palm Oil",
+    "aliases": [],
+    "risk": "Moderate",
+    "description": "High in saturated fat; environmental concerns around palm plantation practices."
+  },
+  {
+    "name": "Whole Wheat Flour",
+    "aliases": ["Wholemeal Flour"],
+    "risk": "Safe",
+    "description": "Whole grain provides fiber, B vitamins, and minerals compared with refined flour."
+  },
+  {
+    "name": "Oats",
+    "aliases": ["Oat", "Rolled Oats", "Oats Flour"],
+    "risk": "Safe",
+    "description": "Good source of beta-glucan fiber; generally heart-friendly."
+  },
+  {
+    "name": "Milk",
+    "aliases": ["Cow Milk", "Toned Milk", "Skim Milk"],
+    "risk": "Safe",
+    "description": "Provides protein, calcium, and B12; not suitable for milk allergy or strict vegan diets."
+  },
+  {
+    "name": "Whey Protein",
+    "aliases": ["Whey Protein Concentrate", "Whey Protein Isolate"],
+    "risk": "Safe",
+    "description": "Complete dairy protein; isolate is lower in lactose for many people."
+  },
+  {
+    "name": "Soy Protein",
+    "aliases": ["Soy Protein Isolate"],
+    "risk": "Safe",
+    "description": "Plant-based complete protein; allergen for soy-sensitive individuals."
+  },
+  {
+    "name": "Corn Syrup",
+    "aliases": ["Glucose Syrup"],
+    "risk": "High",
+    "description": "Concentrated sweetener with high glycemic impact and low satiety."
+  },
+  {
+    "name": "Maltodextrin",
+    "aliases": [],
+    "risk": "High",
+    "description": "Rapidly digested starch; high glycemic index and limited nutritional value."
+  },
+  {
+    "name": "Polydextrose",
+    "aliases": ["E1200"],
+    "risk": "Moderate",
+    "description": "Soluble fiber bulking agent; excess may cause bloating or loose stools."
+  },
+  {
+    "name": "Tapioca Starch",
+    "aliases": [],
+    "risk": "Moderate",
+    "description": "Refined starch with high glycemic effect relative to whole grains."
+  },
+  {
+    "name": "Carrageenan",
+    "aliases": ["E407"],
+    "risk": "Moderate",
+    "description": "Seaweed-derived thickener; some people report digestive sensitivity."
+  },
+  {
+    "name": "Xanthan Gum",
+    "aliases": ["E415"],
+    "risk": "Safe",
+    "description": "Common fermented thickener; generally well tolerated at food levels."
+  },
+  {
+    "name": "Guar Gum",
+    "aliases": ["E412"],
+    "risk": "Safe",
+    "description": "Fiber-based thickener; high doses may cause gas in sensitive people."
+  },
+  {
+    "name": "Citric Acid",
+    "aliases": ["E330"],
+    "risk": "Safe",
+    "description": "Natural acidulant and preservative; generally recognized as safe."
+  },
+  {
+    "name": "Sodium Benzoate",
+    "aliases": ["E211"],
+    "risk": "High",
+    "description": "Preservative; can form benzene with vitamin C under some conditions in beverages."
+  },
+  {
+    "name": "Monosodium Glutamate",
+    "aliases": ["MSG", "E621"],
+    "risk": "High",
+    "description": "Flavor enhancer; some individuals report sensitivity reactions."
+  },
+  {
+    "name": "Aspartame",
+    "aliases": ["E951"],
+    "risk": "High",
+    "description": "Artificial sweetener; not suitable for phenylketonuria; debated long-term use."
+  },
+  {
+    "name": "Stevia",
+    "aliases": ["Steviol Glycosides", "E960"],
+    "risk": "Safe",
+    "description": "Non-caloric natural sweetener; generally safe at approved use levels."
+  },
+  {
+    "name": "Olive Oil",
+    "aliases": ["Extra Virgin Olive Oil"],
+    "risk": "Safe",
+    "description": "Rich in monounsaturated fats and polyphenols."
+  },
+  {
+    "name": "Coconut Oil",
+    "aliases": [],
+    "risk": "Moderate",
+    "description": "Very high in saturated fat; use in moderation."
+  },
+  {
+    "name": "Eggs",
+    "aliases": ["Egg", "Egg White", "Egg Yolk"],
+    "risk": "Safe",
+    "description": "High-quality protein and micronutrients; allergen for egg allergy."
+  },
+  {
+    "name": "Honey",
+    "aliases": [],
+    "risk": "Moderate",
+    "description": "Natural sugar source; still contributes calories and affects blood glucose."
+  },
+  {
+    "name": "Cocoa Powder",
+    "aliases": [],
+    "risk": "Safe",
+    "description": "Source of flavanols and minerals; often paired with sugar in products."
+  }
+]

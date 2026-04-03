@@ -1,0 +1,42 @@
+{
+  "beverages_soft_drinks": {
+    "label": "Soft drinks & sweetened beverages",
+    "keywords": ["carbonated water", "cola", "soda", "soft drink", "energy drink", "sports drink", "fruit drink", "nectar"]
+  },
+  "dairy_yogurt": {
+    "label": "Dairy & yogurt",
+    "keywords": ["milk", "yogurt", "curd", "dahi", "cheese", "butter", "cream", "dairy"]
+  },
+  "bakery_bread": {
+    "label": "Bakery & bread",
+    "keywords": ["bread", "bun", "croissant", "biscuit", "cookie", "cracker", "cake", "pastry", "muffin"]
+  },
+  "snacks_chips": {
+    "label": "Snacks & chips",
+    "keywords": ["chips", "crisps", "namkeen", "snack", "puffed", "extruded"]
+  },
+  "breakfast_cereal": {
+    "label": "Breakfast cereal",
+    "keywords": ["cereal", "muesli", "granola", "corn flakes", "oats", "breakfast"]
+  },
+  "confectionery": {
+    "label": "Confectionery & chocolate",
+    "keywords": ["chocolate", "candy", "toffee", "gum", "sweet", "sugar boiled"]
+  },
+  "instant_noodles": {
+    "label": "Instant noodles & cups",
+    "keywords": ["instant noodles", "cup noodles", "ramen", "maggi"]
+  },
+  "ready_meals": {
+    "label": "Ready meals & frozen foods",
+    "keywords": ["ready meal", "frozen", "microwave", "heat and eat", "TV dinner"]
+  },
+  "sauces_condiments": {
+    "label": "Sauces & condiments",
+    "keywords": ["ketchup", "sauce", "mayonnaise", "dressing", "chutney", "pickle", "mustard"]
+  },
+  "baby_food": {
+    "label": "Baby food",
+    "keywords": ["infant formula", "baby food", "follow-on", "weaning"]
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "milk",
+    "name": "Milk",
+    "aliases": ["Dairy", "Lactose", "Whey", "Casein", "Butter", "Ghee", "Cream"],
+    "keywords": ["milk", "dairy", "lactose", "whey", "casein", "butter", "cream", "ghee", "yogurt", "cheese"],
+    "description": "Cow's milk proteins and lactose; common in infant and childhood allergy; lactose intolerance is non-immune."
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "aliases": ["Eggs", "Albumen", "Ovalbumin"],
+    "keywords": ["egg", "albumen", "ovalbumin", "lysozyme", "mayonnaise"],
+    "description": "Egg white and yolk proteins; frequent allergen in baked goods and sauces."
+  },
+  {
+    "id": "peanut",
+    "name": "Peanuts",
+    "aliases": ["Groundnut", "Arachis"],
+    "keywords": ["peanut", "groundnut", "arachis"],
+    "description": "Legume allergen; can cause severe reactions; often declared explicitly on labels."
+  },
+  {
+    "id": "tree_nuts",
+    "name": "Tree nuts",
+    "aliases": ["Almond", "Cashew", "Walnut", "Hazelnut", "Pistachio", "Brazil nut", "Macadamia"],
+    "keywords": ["almond", "cashew", "walnut", "hazelnut", "pistachio", "macadamia", "pecan", "brazil nut"],
+    "description": "Each tree nut can be a distinct allergen; cross-contact is common in facilities."
+  },
+  {
+    "id": "soy",
+    "name": "Soy",
+    "aliases": ["Soya", "Soybean", "Soy lecithin"],
+    "keywords": ["soy", "soya", "soybean", "tofu", "edamame", "soy protein", "lecithin"],
+    "description": "Common plant protein; lecithin may be highly refined but is often labeled for soy-allergic consumers."
+  },
+  {
+    "id": "wheat_gluten",
+    "name": "Wheat / Gluten",
+    "aliases": ["Gluten", "Barley", "Rye", "Oats (may contain gluten)"],
+    "keywords": ["wheat", "gluten", "barley", "rye", "malt", "flour", "semolina", "durum"],
+    "description": "Celiac disease requires strict gluten avoidance; wheat allergy is IgE-mediated to wheat proteins."
+  },
+  {
+    "id": "sesame",
+    "name": "Sesame",
+    "aliases": ["Tahini", "Sesame oil (protein traces)"],
+    "keywords": ["sesame", "tahini", "hummus"],
+    "description": "Increasingly recognized allergen; seeds and pastes."
+  },
+  {
+    "id": "fish",
+    "name": "Fish",
+    "aliases": ["Anchovy", "Cod", "Salmon"],
+    "keywords": ["fish", "anchovy", "cod", "salmon", "tuna"],
+    "description": "Parvalbumin and other fish proteins; distinct from shellfish allergy."
+  },
+  {
+    "id": "shellfish",
+    "name": "Crustaceans / Molluscs",
+    "aliases": ["Shrimp", "Crab", "Lobster", "Mussel"],
+    "keywords": ["shrimp", "crab", "lobster", "prawn", "mussel", "oyster", "shellfish"],
+    "description": "Tropomyosin-related allergy; crustaceans and molluscs are often listed separately."
+  },
+  {
+    "id": "mustard",
+    "name": "Mustard",
+    "aliases": ["Mustard seed", "Mustard flour"],
+    "keywords": ["mustard"],
+    "description": "Recognized allergen in EU/Canada; present in condiments and spice mixes."
+  }
+]
